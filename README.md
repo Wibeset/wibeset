@@ -50,11 +50,11 @@ live standings, and chirp your rivals — all in one place.
 
 *Coming soon.*
 
-### Makearesu.me
+### Make a resume
 
 **Make a resume in 5 minutes.**
 
-*Coming soon.* [makearesu.me →](https://makearesu.me)
+[makearesu.me →](https://makearesu.me)
 
 ### Reliure
 
@@ -84,7 +84,7 @@ app.
 already in your cabinet into tonight's drink: 52 recipes, exact measures, no
 account, no ads.
 
-*Coming soon.* [dernierverre.app →](https://dernierverre.app)
+[dernierverre.app →](https://dernierverre.app)
 
 ### Coutume
 
@@ -92,7 +92,15 @@ account, no ads.
 to build, bad ones to quit, one tap to log, and Apple Health fills in the rest.
 No account, no ads.
 
-*Coming soon.* [coutume.app →](https://coutume.app)
+[coutume.app →](https://coutume.app)
+
+### L'Autre Nuit
+
+**Catch your dreams before they fade.** A dream journal for iPhone: a dictation
+in the dark, half-asleep, and back to sleep. Over time it shows the people,
+places and themes that come back. It never interprets dreams. No account, no ads.
+
+[lautrenuit.app →](https://lautrenuit.app)
 
 ### TopNHLPlayers.com
 
