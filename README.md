@@ -76,7 +76,7 @@ with posters, trailers, episodes, verdicts and stats. Free, no account, no ads.
 kept with its map, its numbers and a few words about the day. Not a performance
 app.
 
-*Coming soon.* [arpente.app →](https://arpente.app)
+[arpente.app →](https://arpente.app)
 
 ### Dernier Verre
 
