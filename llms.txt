@@ -13,7 +13,7 @@ Key facts:
 - Working languages: English and French. The site exists in both (/ and /fr/).
 - Contact: hello@wibeset.ca
 - Focus: web and mobile applications, plus native macOS apps.
-- Six of the twelve products below are not released yet; six are available now.
+- Fourteen products are listed below; Noue and The Chirp League are not released yet.
 
 ## Products
 
@@ -27,6 +27,7 @@ Key facts:
 - [Dernier Verre](https://dernierverre.app): A free cocktail app that turns what's already in your cabinet into tonight's drink. 52 recipes (six alcohol-free) in a full-screen poster feed; tick the ingredients in your bar to see what's ready to serve or one ingredient away; filter by occasion, flavour, strength and difficulty; measures in ml or oz, scaled from one to twelve glasses. No account, no ads, works offline. iPhone app. Available now.
 - [Coutume](https://coutume.app): A free habit tracker — habits to build fill a ring as the day goes; habits to quit are kept by default, you only log the day you slip, and Coutume counts days without, money saved and urges resisted. One tap to log; Apple Health fills in steps, exercise minutes, mindful minutes and water. Streaks forgive one missed day a week; eleven levels, eighteen milestones, a monthly calendar and Home Screen widgets. No account, no ads, data stays on the iPhone and in the user's private iCloud. iPhone app, in English and French. Available now.
 - [L'Autre Nuit](https://lautrenuit.app): A free dream journal built to catch a dream in under ten seconds on waking, half-asleep and in the dark — a control in Control Center, on the Lock Screen or the Action button opens a black and dim-red capture screen with on-device dictation. Later, add people, places, themes and emotions, mark lucid dreams and nightmares, and see what comes back over time. It never interprets dreams. No account, no ads, dreams stay on the iPhone and in the user's private iCloud, behind Face ID. iPhone app, in English, French and Spanish.
+- [Trempé](https://trempeapp.com): A workout journal and routine builder — build routines from A to Z out of strength, Tabata, AMRAP and EMOM blocks, or just log “legs” with one tap. Timers with voice and sounds, 12 ready-made routines, personal records, plate loading in kilograms or pounds, a monthly calendar and CSV export. 25 sessions to try everything, then a single purchase, never a subscription. No account, no ads, data stays on the iPhone. iPhone app (iOS 18 or later), in English and French.
 - [TopNHLPlayers.com](https://topnhlplayers.com): The top ten players of every NHL season for the last ten years, ranked season by season. Website. Available now.
 - [Luere](https://luere.app): A free, native macOS app that shrinks, converts, crops and resizes images, with a live before/after compare slider. Supports JPEG, PNG, WebP, AVIF, HEIC, TIFF and GIF. Requires macOS 26 or later. Everything runs on the user's Mac — nothing is ever uploaded. Available now.
 - [Luere Icon Studio](https://luere.app/icon-studio/): A free, native macOS app that turns a single logo into every icon and favicon size for web, macOS, iOS, Android, Windows, Linux and Steam, including favicon.ico, PWA maskable icons, .icns, Xcode AppIcon.appiconset bundles, Android launcher icons, Steamworks icons, Tauri and Electron icon sets, browser-extension icons, Microsoft Store (MSIX) assets, Expo assets and social avatars. Requires macOS 14 or later. Runs entirely on the user's Mac. Available now.
@@ -44,4 +45,4 @@ Key facts:
 - [Founder](https://dominicmartineau.com): Dominic Martineau, founder and developer.
 - [Contact](mailto:hello@wibeset.ca): hello@wibeset.ca — questions in English or French.
 
-Last updated: 2026-10-12.
+Last updated: 2026-12-30.
