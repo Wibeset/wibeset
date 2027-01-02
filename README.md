@@ -26,13 +26,13 @@ Everything here is ours — designed, built and shipped in-house.
 
 ## Products
 
-### Puuunch
+### QuatorzeJours
 
 **A fast, beautiful timesheet for freelancers and small teams.** Log time,
 review the week, and send it for approval — without the accounting-software
 feel.
 
-[puuun.ch →](https://puuun.ch/)
+[quatorzejours.com →](https://quatorzejours.com/)
 
 ### Noue
 
